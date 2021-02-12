@@ -14,5 +14,5 @@ Sted: Discord <br>
 Tidspunkt: 08:15- 12:00 <br>
 Forberedelse: Ingen <br>
 Dagsorden: Færdiggørelse af projektforslag <br>
-Fraværende: Ali (Mødt 08:20), Oskar <br>
+Fraværende: Ali (Mødt 08:20), Oskar(mødt 09:25) <br>
 Referat: 
