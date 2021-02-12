@@ -15,4 +15,4 @@ Tidspunkt: 08:15- 12:00 <br>
 Forberedelse: Ingen <br>
 Dagsorden: Færdiggørelse af projektforslag <br>
 Fraværende: Ali (Mødt 08:20), Oskar(mødt 09:25) <br>
-Referat: 
+Referat: Gruppen færdiggjorde projektforslaget, samt udfyldte en belbin gruppeprofil, der beskriver styrker og svagheder i gruppen ud fra belbins teamroller.
