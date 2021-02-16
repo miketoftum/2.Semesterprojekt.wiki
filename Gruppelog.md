@@ -29,3 +29,4 @@ Arbejde med inceptionsdokument, diskussion omkring usikkerhed ift. projektrappor
 Spørgsmål til vejleder: <br>
 Indholdsfortegnelse i rapport. <br>
 Omkring vejlederkontrakt. <br>
+RUP eller UP. <br>
