@@ -24,7 +24,8 @@ Tidspunkt: 11:00 - <br>
 Forberedelse: Ingen <br>
 Dagsorden: Arbejde med inceptionsdokument <br>
 Fraværende: Emil <br>
-Referat: 
+# Referat: 
 Arbejde med inceptionsdokument, diskussion omkring usikkerhed ift. projektrapport samt inceptionsdokument. <br>
 Spørgsmål til vejleder: <br>
 Indholdsfortegnelse i rapport. <br>
+Omkring vejlederkontrakt. <br>
