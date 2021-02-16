@@ -54,3 +54,5 @@ Database og to brugergrænseflader.
 
 ## Problemanalysefase
 Lav en grundig analyse, LAV ETIVITET 4 I FÆLLESSKAB, gennemgå det faglige stof, lav problemtræer, use case scenarios, hele moletjavsen, sørg for at være grundig.
+
+## Lav en formålsparagraf!!
