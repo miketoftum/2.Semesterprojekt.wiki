@@ -16,3 +16,12 @@ Forberedelse: Ingen <br>
 Dagsorden: Færdiggørelse af projektforslag <br>
 Fraværende: Ali (Mødt 08:20), Oskar(mødt 09:25) <br>
 Referat: Gruppen færdiggjorde projektforslaget, samt udfyldte en belbin gruppeprofil, der beskriver styrker og svagheder i gruppen ud fra belbins teamroller.
+
+## Uge 7
+### Tirsdag - Projektarbejde <br>
+Sted: Discord <br>
+Tidspunkt: 11:00 - <br>
+Forberedelse: Ingen <br>
+Dagsorden: Arbejde med inceptionsdokument <br>
+Fraværende:  <br>
+Referat: 
