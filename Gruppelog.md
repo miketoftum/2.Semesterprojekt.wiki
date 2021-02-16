@@ -56,3 +56,27 @@ Database og to brugergrænseflader.
 Lav en grundig analyse, LAV ETIVITET 4 I FÆLLESSKAB, gennemgå det faglige stof, lav problemtræer, use case scenarios, hele moletjavsen, sørg for at være grundig.
 
 ## Lav en formålsparagraf!!
+
+## Mikes Noter <br>
+Hvis man er fraværende til vejledermøder, skal der skrives til Jeppe på mail! 
+
+Projektforslag:
+Snak om problemstilling – der var tvivl i gruppen omkring hvordan det skulle formuleres. 
+Der er for meget fokus på de 30 sekunder og penge fra TV2 – ikke digitaliseringen af credits, samt de andre problemstillinger.  
+Gruppens idé diskuteres – hvad er det for et produkt vi gerne vil lave? Det virker som om gruppen allerede har fortaget beslutninger, der kan gøre inceptionsfasen ufleksibel. 
+Hvordan vil gruppen beskrive produktet. Overvej måden projektforslaget er beskrevet ud fra hvordan vi gør ting. 
+Faglig og personlig motivation – hvad er vi passionerede omkring? Hvad ville være spændende at arbejde med. 
+Find ud af hvilke muligheder der er i det ting der er i TV2’s oplæg. Hvad er vores personlige motivation til at arbejde med dette. 
+Vi skal finde ud af om TV2’s krav er fornuftige og kan lade sig gøre. 
+
+Problemanalyse fasen – overvej hvad problemet er – kig på casen – hvad er problemdomænet – hvor ligger det henne? Konkretiser hvad problemet er!
+Efter analysen – kig på løsningsmodeller – hvilke løsningsforslag er mulige? 
+
+Problemfasen færdig til på næste tirsdag – ud fra analysefasen kan problemformuleringen laves.
+Lav problemtræer, andre værktøjer, metoder mm.
+Se E-tivitet 4.
+
+Skriv formål med vejlederkontrakt skal skrives i kontrakten, som første punkt. Har den et værdiskabende formål? Overvej med alle dokumenter om de er værdiskabende, og begrund hvorfor de er medtaget eller fravalgt. 
+
+Start med problemanalysen. 
+
