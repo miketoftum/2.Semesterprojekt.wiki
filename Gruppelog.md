@@ -23,5 +23,5 @@ Sted: Discord <br>
 Tidspunkt: 11:00 - <br>
 Forberedelse: Ingen <br>
 Dagsorden: Arbejde med inceptionsdokument <br>
-Fraværende:  <br>
+Fraværende: Emil <br>
 Referat: 
