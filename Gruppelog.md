@@ -62,5 +62,14 @@ Start med problemanalysen.
 Sted: Discord <br>
 Tid: 09:00 <br>
 Forberedelse: Læs e-tivitet 04. <br>
-Dagsorden: Færdiggør e-tivitet 04 i fællesskab, i forlængelse af det, så udarbejd en grunddig problemformulering, med brug af bl.a. et problemtræ. 
+Dagsorden: Færdiggør e-tivitet 04 i fællesskab, i forlængelse af det, så udarbejd en grunddig problemformulering, med brug af bl.a. et problemtræ.
+
+## Uge 8 <br>
+### Tirsdag - Projektarbejde <br>
+Sted: Discord <br>
+Tid: 12:00 <br>
+Forberedelse: Ingen <br>
+Dagsorden: Yderligere problemanalyse, samt opstart på problemformulering <br>
+Fraværende: Oskar, Farhiya <br>
+Referat: <br> 
 
