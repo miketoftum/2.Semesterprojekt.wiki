@@ -114,3 +114,10 @@ Forberedelse: Læs kapitel 4 i Sommerville's Software Engineering + E-tivitet 05
 Dagsorden: Videre arbejde med problemanalyse <br>
 Fraværende: Emil (mødt 09:10), Farhiya (mødt 09:15) <br>
 Referat: <br>
+Gruppen arbejdede med brugsmønstre og analyse af udfordringerne i TV2's case. 
+Det blev besluttet i plenum, at gruppen mødes d. 28/2, d. 1/3, d. 2/3. 
+D. 28/2 mødes gruppen 16:00 på discord, for at arbejde med kravanalyse og use-case diagrammer. 
+D. 1/3 mødes gruppen for at arbejde med problemanalysen, 09:00.
+D. 2/3 mødes gruppen for at arbejde med spørgsmål til TV2 angående case, 09:00.
+
+### Søndag - Projektarbejde
