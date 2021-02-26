@@ -79,7 +79,7 @@ Fraværende: Oskar <br>
 Tilstede: Ali, Mike, Farhiya og Emil <br>
 
 Dagsorden: Gennemgang af vores iceptionsdokument henholdsvis problemanalysen og problemtræet. Spørgsmålet til Jeppe er: Hvorvidt iceptionsdokumentet er udført korrekt og i tilfælde af den ikke er udført korrekt hvilke mangler og fejl der er blevet lavet. 
-Gennemgang af vores punkter i inceptionsdokumentet 
+Gennemgang af vores punkter i inceptionsdokumentet <br>
 1.1  Projektets rammer og baggrunden for projektet: 
 Vi skal fokusere mere på hvorfor er dette projekt er blevet “leveret” til os 
 
