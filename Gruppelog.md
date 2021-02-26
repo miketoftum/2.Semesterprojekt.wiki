@@ -67,9 +67,16 @@ Dagsorden: Færdiggør e-tivitet 04 i fællesskab, i forlængelse af det, så ud
 ## Uge 8 <br>
 ### Tirsdag - Projektarbejde <br>
 Sted: Discord <br>
-Tid: 12:00 <br>
+Tid: 12:00 - 16:00 <br>
 Forberedelse: Ingen <br>
 Dagsorden: Yderligere problemanalyse, samt opstart på problemformulering <br>
 Fraværende: Oskar, Farhiya <br>
 Referat: <br> 
 
+### Fredag - Projektarbejde <br>
+Sted: Discord <br>
+Tid: 09:00 - <br>
+Forberedelse: Læs kapitel 4 i Sommerville's Software Engineering + E-tivitet 05 <br>
+Dagsorden: Videre arbejde med problemanalyse <br>
+Fraværende: <br>
+Referat: <br>
