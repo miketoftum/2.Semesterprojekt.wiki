@@ -73,6 +73,40 @@ Dagsorden: Yderligere problemanalyse, samt opstart på problemformulering <br>
 Fraværende: Oskar, Farhiya <br>
 Referat: <br> 
 
+## Emils noter <br>
+  
+Fraværende: Oskar
+Tilstede: Ali, Mike, Farhiya og Emil
+
+Dagsorden: Gennemgang af vores iceptionsdokument henholdsvis problemanalysen og problemtræet. Spørgsmålet til Jeppe er: Hvorvidt iceptionsdokumentet er udført korrekt og i tilfælde af den ikke er udført korrekt hvilke mangler og fejl der er blevet lavet. 
+Gennemgang af vores punkter i inceptionsdokumentet 
+1.1  Projektets rammer og baggrunden for projektet: 
+Vi skal fokusere mere på hvorfor er dette projekt er blevet “leveret” til os 
+
+1.2  Formål med og mål for inceptionfasen (vores formål):
+Ændre iceptionsfasen. Den del har vi skrevet er for meget om selve teorien bag en inceptionsfase og ikke hvad vores formål er og hvilke dele vi vil dække af i projektet. Det er vigtigt at vi behandler denne case som en businesscase og ikke en universitetscase. 
+
+1.3 Problemanalysen: 
+Vi genfortæller hvad der står i vores projektoplæg. Det er vigtigt at vi her beskriver problemet ordentligt. Kig evt. i pensum omkring problemanalysen. Mangler i analysen er systematik, struktur og en rødtråd. 
+
+Problemtræet: 
+Problemtræet er ikke udført korrekt. Det er svært at se hvad vi mener med virkningerne og årsagerne. Beskriv konkret hvad vi mener med et digitalt transmissionssystem. 
+
+Hvad vi skal lave? 
+
+1.4 Problemformulering og afgrænsninger
+Det er vigtigt at vi sammensætter analysen og problemtræet så det bliver lavet en ordentlig problemformulering. Vi skal argumenter for vores valg af afgrænsning. 
+
+2. Faglige vidensgrundlag:
+Den faglige vidensgrundlag er en gennemgang af hvilken viden man skal have for at gennemfører dette projekt med øje på den afgrænsning vi har sat. Fx “vi tager ikke nemID med til bruger fordi …. men vi tager XXXX med fordi …..
+
+Oplægget til TV2 (d. 02-03-2021)
+Vi skal have nogle klare ideer på hvordan vores program skal laves og se ud. Det er her vi får muligheden for at spørge ind til de krav vi gerne ville arbejde med og hører TV2 om hvordan de ser deres krav og hvor vigtige de er. Det er også vigtigt for TV2 at de bliver præsenteret med et omrids af et program som de gerne vil købe af os. Vi skal se os som et IT-firma som konkurrere med andre firmaer hvor dem som præsentere det bedste og mest struktureret bliver valgt. 
+
+Det er vigtigt at have flere forskellige use case diagrammer som TV2 kan kigge på (bare simple UCD) gerne 3-5 stykker. Ud fra UCD kan vi generere vores kravspecifikation. Det er vigtigt at vi har lavet vores kravanalyse inden mødet. 
+Vi kan spørge ind under virksomheds mødet fx “Vi har valgt kravet specifikke bruger hvordan ser i at vi løser dette krav” 
+
+
 ### Fredag - Projektarbejde <br>
 Sted: Discord <br>
 Tid: 09:00 - <br>
