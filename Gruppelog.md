@@ -78,5 +78,5 @@ Sted: Discord <br>
 Tid: 09:00 - <br>
 Forberedelse: Læs kapitel 4 i Sommerville's Software Engineering + E-tivitet 05 <br>
 Dagsorden: Videre arbejde med problemanalyse <br>
-Fraværende: Emil, Farhiya <br>
+Fraværende: Emil (mødt 09:10), Farhiya <br>
 Referat: <br>
