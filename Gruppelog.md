@@ -73,7 +73,7 @@ Dagsorden: Yderligere problemanalyse, samt opstart på problemformulering <br>
 Fraværende: Oskar, Farhiya <br>
 Referat: <br> 
 
-## Emils noter <br>
+## Emils referat <br>
   
 Fraværende: Oskar
 Tilstede: Ali, Mike, Farhiya og Emil
