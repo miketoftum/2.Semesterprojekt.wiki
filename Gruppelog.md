@@ -122,7 +122,7 @@ D. 2/3 mødes gruppen for at arbejde med spørgsmål til TV2 angående case, 09:
 
 ### Søndag - Projektarbejde
 Sted: Discord <br>
-Tid: 16:00 - <br>
+Tid: 16:00 - 18:00 <br>
 Dagsorden: arbejde med kravanalyse og use-case diagram <br>
 Fraværende: Oskar (mødt 16:10) <br>
-Referat: <br>
+Referat: Der blev arbejdet videre med kravanalysen, problemanalysen, samt problemformulering<br>
