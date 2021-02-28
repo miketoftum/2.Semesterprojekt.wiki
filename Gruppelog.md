@@ -109,11 +109,11 @@ Vi kan spørge ind under virksomheds mødet fx “Vi har valgt kravet specifikke
 
 ### Fredag - Projektarbejde <br>
 Sted: Discord <br>
-Tid: 09:00 - <br>
+Tid: 09:00 - 13:00 <br>
 Forberedelse: Læs kapitel 4 i Sommerville's Software Engineering + E-tivitet 05 <br>
 Dagsorden: Videre arbejde med problemanalyse <br>
 Fraværende: Emil (mødt 09:10), Farhiya (mødt 09:15) <br>
-Referat: <br>
+Referat: 
 Gruppen arbejdede med brugsmønstre og analyse af udfordringerne i TV2's case. 
 Det blev besluttet i plenum, at gruppen mødes d. 28/2, d. 1/3, d. 2/3. 
 D. 28/2 mødes gruppen 16:00 på discord, for at arbejde med kravanalyse og use-case diagrammer. 
@@ -121,3 +121,8 @@ D. 1/3 mødes gruppen for at arbejde med problemanalysen, 09:00.
 D. 2/3 mødes gruppen for at arbejde med spørgsmål til TV2 angående case, 09:00.
 
 ### Søndag - Projektarbejde
+Sted: Discord <br>
+Tid: 16:00 - <br>
+Dagsorden: arbejde med kravanalyse og use-case diagram <br>
+Fraværende: Oskar <br>
+Referat: <br>
