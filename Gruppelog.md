@@ -126,3 +126,11 @@ Tid: 16:00 - 18:00 <br>
 Dagsorden: arbejde med kravanalyse og use-case diagram <br>
 Fraværende: Oskar (mødt 16:10) <br>
 Referat: Der blev arbejdet videre med kravanalysen, problemanalysen, samt problemformulering<br>
+
+## Uge 9
+### Mandag - Projektarbejde 
+Sted: Discord <br>
+Tid: 09:00 - <br>
+Dagsorden: Videre arbejde med problemanalyse<br>
+Fraværende: Ingen <br>
+Referat: <br>
