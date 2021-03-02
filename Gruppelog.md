@@ -130,7 +130,14 @@ Referat: Der blev arbejdet videre med kravanalysen, problemanalysen, samt proble
 ## Uge 9
 ### Mandag - Projektarbejde 
 Sted: Discord <br>
-Tid: 09:00 - <br>
+Tid: 09:00 - 11:00 <br>
 Dagsorden: Videre arbejde med problemanalyse<br>
 Fraværende: Ingen <br>
+Referat: Problemanalysen blev færdiggjort <br>
+
+### Tirsdag - Projektarbejde <br>
+Sted: Discord <br>
+Tid: 09:00 - <br>
+Dagsorden: Udarbejdelse af spørgsmål til TV2 <br>
+Fraværende: Oskar <br>
 Referat: <br>
