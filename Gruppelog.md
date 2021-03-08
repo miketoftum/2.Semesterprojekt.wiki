@@ -145,6 +145,7 @@ Referat: Vi fik udarbejdet spørgsmål til TV2, samt valgt den paneldeltager der
 ## Uge 10
 ### Mandag - Projektarbejde <br>
 Sted: Discord <br>
-Tid: 09:00 - <br>
+Tid: 09:00 - 13:30 <br>
 Dagsorden: Videre arbejde på inceptionsdokumentet <br>
 Fraværende: Oskar(09:30), Farhiya(mødt 09:07), Emil <br>
+Referat: Der er blevet arbejdet videre med inceptionsdokumentet, heriblandt ferps+, og MoSCoW <br>
