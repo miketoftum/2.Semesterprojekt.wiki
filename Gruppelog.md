@@ -147,4 +147,4 @@ Referat: Vi fik udarbejdet spørgsmål til TV2, samt valgt den paneldeltager der
 Sted: Discord <br>
 Tid: 09:00 - <br>
 Dagsorden: Videre arbejde på inceptionsdokumentet <br>
-Fraværende: Oskar, Farhiya, Emil <br>
+Fraværende: Oskar, Farhiya(mødt 09:07), Emil <br>
