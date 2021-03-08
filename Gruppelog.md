@@ -137,7 +137,14 @@ Referat: Problemanalysen blev færdiggjort <br>
 
 ### Tirsdag - Projektarbejde <br>
 Sted: Discord <br>
-Tid: 09:00 - <br>
+Tid: 09:00 - 11:00 <br>
 Dagsorden: Udarbejdelse af spørgsmål til TV2 <br>
 Fraværende: Oskar <br>
-Referat: <br>
+Referat: Vi fik udarbejdet spørgsmål til TV2, samt valgt den paneldeltager der skulle stille spørgsmålene <br>
+
+## Uge 10
+### Mandag - Projektarbejde <br>
+Sted: Discord <br>
+Tid: 09:00 - <br>
+Dagsorden: Videre arbejde på inceptionsdokumentet <br>
+Fraværende: Oskar, Farhiya, Emil <br>
