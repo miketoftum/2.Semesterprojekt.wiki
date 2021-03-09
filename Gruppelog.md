@@ -156,3 +156,20 @@ Tid: 09:00 - <br>
 Dagsorden: Videre arbejde på inceptionsdokumentet <br>
 Fraværende: Oskar (mødt 09:15) <br>
 Referat: <br>
+
+## Spørgsmål til Jeppe <br>
+# Hvordan bruger man et problemtræ, når virkning og årsag er cirkulær? 
+I forbindelse med vores problemtræ, er vores nøgleproblem, årsag og virkning cirkulært. 
+Normalt når man arbejder med et problemtræ, gør man det fordi man arbejder med et vagt, udefineret spørgsmål og man skal komme frem til en løsning. 
+Vi bliver præsenteret med et problem, samt en ønsket løsning fra en klient og gruppen finder det svært at lave et problemtræ der giver mening. <br>
+
+# Afgrænsning af et afgrænset problem? 
+TV2 præsenterer os med et problem, som de allerede til dels har afgrænset, hvordan afgrænser vi problemet uden et funktionelt problemtræ? Se ovenover. <br>
+
+# Ift. til FURPS hvad indebærer operation requirements? <br>
+
+# Metoder i elaborationsfasen? <br>
+
+# Hvad kan skæres fra i inceptionsdokumentet? <br>
+
+
