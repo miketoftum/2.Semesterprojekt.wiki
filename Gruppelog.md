@@ -154,5 +154,5 @@ Referat: Der er blevet arbejdet videre med inceptionsdokumentet, heriblandt ferp
 Sted: Discord <br>
 Tid: 09:00 - <br>
 Dagsorden: Videre arbejde på inceptionsdokumentet <br>
-Fraværende: Oskar <br>
+Fraværende: Oskar (mødt 09:15) <br>
 Referat: <br>
