@@ -175,43 +175,43 @@ Tilstede: Ali, Oskar, Farhiya og Emil <br>
 Ordstyrer: Oskar <br>
 Dagsorden: Hvad skal vi gøre med vores problemtræ/nøgleproblemet. Vi har problemer med vores afgrænsning fordi dette er normalt noget man finder i problemtræet. Til FURPS hvad indebærer operation requirements? Samme med metoder i elaborationsfasen. Hvad skal vi skærere fra i inceptionsdokumentet da vi er bange for at det fylder for meget.
  
-Fremvisning af inceptionsdokumentet.
-Spørgsmål: Vi har svært ved at se hvordan/ hvorfor vi skal lave et problemtræ?
-Gennemgang af: 1.4 Problemformuleringen og afgræsning
-Underspørgsmålet: ”Hvordan anvender man iterative udviklingsmetoder i forbindelse med softwareudvikling?
-”Hvordan hænger det sammen med problemformuleringen?”
-Problemformulering kan afhjælpes ved at kigge på problemet fra den modsatte retning.
-”Hvad forventer I at der kommer til at stå i jeres konklusion, når vi er færdig?”
+Fremvisning af inceptionsdokumentet. <br>
+Spørgsmål: Vi har svært ved at se hvordan/ hvorfor vi skal lave et problemtræ? <br>
+Gennemgang af: 1.4 Problemformuleringen og afgræsning <br>
+Underspørgsmålet: ”Hvordan anvender man iterative udviklingsmetoder i forbindelse med softwareudvikling? <br>
+”Hvordan hænger det sammen med problemformuleringen?” <br>
+Problemformulering kan afhjælpes ved at kigge på problemet fra den modsatte retning. <br>
+”Hvad forventer I at der kommer til at stå i jeres konklusion, når vi er færdig?” <br>
 ”Kig på slut resultatet af jeres problemformulering og underspørgsmål”
  
 Jeppes eksempel på det der kan stå i konklusionen ”Når vi har færdiggjort projektet med vores system, er vi sikret at kunstnerne bliver krediteret korrekt” derfra kan man lave en problemformulering der siger ”Hvordan udvikler man et credit management system som sikre at kunstnerne bliver krediteret korrekt for deres arbejde”
  
-Spørgsmål: Hvordan er det lige med afgrænsningen, og hvordan sørger vi for at det er afgrænset korrekt.
-”Det bestemmer I hvor meget eller hvor lidt i afgrænser projektet”
-Hvis ”must have” kravene overholdes og vi selv har valgt de krav vi vil have med, er projektet afgrænset godt og efter vores personlige valg. Men kig på hvad vi KAN lave i projektet.
+Spørgsmål: Hvordan er det lige med afgrænsningen, og hvordan sørger vi for at det er afgrænset korrekt? <br>
+”Det bestemmer I hvor meget eller hvor lidt i afgrænser projektet” <br>
+Hvis ”must have” kravene overholdes og vi selv har valgt de krav vi vil have med, er projektet afgrænset godt og efter vores personlige valg. Men kig på hvad vi KAN lave i projektet. 
  
-Spørgsmål: Ift. til FURPS hvad indebærer operation requirements?
-Hvis ikke det er noget vi mener vi skal have med så skal vi bare lad det ligge.
-De vigtigste er de første fordi det er dem der giver mest mening at tage med i inceptionsfasen
+Spørgsmål: Ift. til FURPS hvad indebærer operation requirements? <br>
+Hvis ikke det er noget vi mener vi skal have med så skal vi bare lad det ligge. <br>
+De vigtigste er de første fordi det er dem der giver mest mening at tage med i inceptionsfasen <br>
  
-Spørgsmål: Hvad skal vi have med i 6. Metoder i elaborationsfasen?
-Det der skal skrives, er HVORDAN vi vil arbejde i elaborationsfasen
-”Forestil jer at i går i 5 klasse hvor i fortæller hvordan man er på tur. Mødes og råb navne op, i bus på tur, så om 30 min i hytte, få et værelse osv.” (WTF xD)
-”Skriv hvordan I vil ”komme igennem” hytteturen”
+Spørgsmål: Hvad skal vi have med i 6. Metoder i elaborationsfasen? <br>
+Det der skal skrives, er HVORDAN vi vil arbejde i elaborationsfasen <br>
+”Forestil jer at i går i 5 klasse hvor i fortæller hvordan man er på tur. Mødes og råb navne op, i bus på tur, så om 30 min i hytte, få et værelse osv.” (WTF xD) <br>
+”Skriv hvordan I vil ”komme igennem” hytteturen” <br>
 Hvad vil vi bruge SCRUM til? Beskriv som om I giver dette videre til jeres ansatte.
  
-7. Ressourcer:
-Ingen tidsplan. Det er en ressourceplan = et overleveringsdokument.
+7. Ressourcer: <br>
+Ingen tidsplan. Det er en ressourceplan = et overleveringsdokument. <br>
 ”Lads os holde os til hytteturen. Vi skal bruge tre pædagoger til at lave mad og de skal arbejde i xx antal timer.
-Kig på hvilke ressourcer skal vi bruge til projektet
+Kig på hvilke ressourcer skal vi bruge til projektet <br>
 Hvor lang tid? Hvor mange er vi? Hvem skal vi bruge? Fx ”vi skal bruge en udvikler med Java baggrund. Og en anden med en anden baggrund”  
 
 Lag en plan for hvor mange timer vi skal arbejde.
  
-8. Konklusionen
-Besvar afsnit 1. og 2. Hvad er konklusionen på dem?
+8. Konklusionen: <br>
+Besvar afsnit 1. og 2. Hvad er konklusionen på dem? <br>
 Fx ”Gennem arbejdet med problemanalysen i casen …. Er det lykkes os at skabe et inceptionsdokument vi alle er glade for”
  
-Spørgsmål: Hvordan kan vi afkorte dokumentet?
-”Kig på tabellerne afkort dem og kig teksten igennem”
+Spørgsmål: Hvordan kan vi afkorte dokumentet? <br>
+”Kig på tabellerne afkort dem og kig teksten igennem” <br>
 Læg de avanceret brugsmønstre og usecase diagrammer i bilag og lav nogle simplere. Brug dem i elaborationsfasen. 
