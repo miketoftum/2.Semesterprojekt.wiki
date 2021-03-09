@@ -149,3 +149,10 @@ Tid: 09:00 - 13:30 <br>
 Dagsorden: Videre arbejde på inceptionsdokumentet <br>
 Fraværende: Oskar(09:30), Farhiya(mødt 09:07), Emil <br>
 Referat: Der er blevet arbejdet videre med inceptionsdokumentet, heriblandt ferps+, og MoSCoW <br>
+
+### Tirsdag - Projektarbejde <br>
+Sted: Discord <br>
+Tid: 09:00 - <br>
+Dagsorden: Videre arbejde på inceptionsdokumentet <br>
+Fraværende: Oskar <br>
+Referat: <br>
