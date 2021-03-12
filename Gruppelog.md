@@ -152,7 +152,7 @@ Referat: Der er blevet arbejdet videre med inceptionsdokumentet, heriblandt ferp
 
 ### Tirsdag - Projektarbejde <br>
 Sted: Discord <br>
-Tid: 09:00 - <br>
+Tid: 09:00 - 12:00 <br>
 Dagsorden: Videre arbejde på inceptionsdokumentet <br>
 Fraværende: Oskar (mødt 09:15) <br>
 Referat: <br>
@@ -215,3 +215,10 @@ Fx ”Gennem arbejdet med problemanalysen i casen …. Er det lykkes os at skabe
 Spørgsmål: Hvordan kan vi afkorte dokumentet? <br>
 ”Kig på tabellerne afkort dem og kig teksten igennem” <br>
 Læg de avanceret brugsmønstre og usecase diagrammer i bilag og lav nogle simplere. Brug dem i elaborationsfasen. 
+
+### Fredag - Projektarbejde <br>
+Sted: Discord <br>
+Tidspunkt: 09:00 - <br>
+Dagsorden: Videre arbejde med inceptionsdokument <br>
+Fraværende: <br>
+Referat: <br>
