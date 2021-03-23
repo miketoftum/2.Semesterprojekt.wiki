@@ -237,4 +237,13 @@ Sted: Discord <br>
 Tidspunkt: 09:00 - <br>
 Dagsorden: Opstart på analysefase <br>
 Fraværende: Ingen <br>
-Referat: <br>
+Referat: Gruppen diskuterede elaborationsfasen, holdt en pause fra 10-12, for at læse om SCRUM.  
+Det blev besluttet af gruppen, at de fremover møder klokken 12 om tirsdagen, da vejledersamtale først er 16. <br>
+
+Spørgsmål til Jeppe: <br>
+Inceptionsfase retrospekt, mangel på konkret vejledning samt, en følelse af uretfærdighed i forhold til reviewdag. 
+Hvem er product owner?
+Hvordan ved vi hvilke elementer af de to forskellige metoder, der er vigtige for projektet? 
+Fx: Scrumbut, kan vi lave SCRUM og kun mødes 2 gange om ugen? Hvilke elementer af SCRUM er "canon"?
+
+Product backlog og sprint backlog, hvordan og hvornår?
