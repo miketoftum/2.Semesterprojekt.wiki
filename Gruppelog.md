@@ -247,3 +247,32 @@ Hvordan ved vi hvilke elementer af de to forskellige metoder, der er vigtige for
 Fx: Scrumbut, kan vi lave SCRUM og kun mødes 2 gange om ugen? Hvilke elementer af SCRUM er "canon"?
 User stories og brugsmønstre, virker lidt selvimodsigende og er forvirrende for os.
 Product backlog og sprint backlog, hvordan og hvornår?
+
+### Tirsdag Vejledermøde
+Inceptionsfase retrospekt, mangel på konkret vejledning samt, en følelse af uretfærdighed i forhold til reviewdag. 
+- Læs stoffet og stil spørgsmål til konkrete ting, som vejleder kan svare på. 
+Hvem er product owner? 
+- Står for hvad der skal laves og hvorfor (ikke hvordan)
+- Tager de ting med til udviiklingsholdet og forklare ting i detaljer —> Godkender det til sidst.
+- Udvikler —> Stiller spørgsmål 
+- Burde udpeges til en person.
+
+ScrumMaster
+- Burde hedde ‘’Expert’’ —> En som man kan gå til for guide og hjælp. Har ansvaret for at man arbejder indenfor rammerne.
+- Den må gerne gå på skift
+
+Hvordan ved vi hvilke elementer af de to forskellige metoder, der er vigtige for projektet? Fx: Scrumbut, kan vi lave SCRUM og kun mødes 2 gange om ugen? 
+- Brug den nye version af scrum beskrivelse til at tage udgangspunkt fra, da den er mere kort og præcis. Der er for mange fortolkninger som vi ikke behøver forholde os til hos de andre scrumguides.
+- Vi skal finde vores egen måde at gøre tingene på indenfor rammer. (Vi behøver for hans skyld ikke bruge scrumbut)
+- Scrum er processorienteret
+
+Product backlog og sprint backlog, hvordan og hvornår?
+- Product backlog - en prioteret backlog, alt man skal nå under hele opgaven - Den er prioteret. 
+- Sprint backlog - Hvad man skal nå under hver sprint
+- Her udviklingsteamet vælge og lave sine opgaver- Det prioteres selv, medmindre man har behov for det. Hvad vi gerne vil nå for hver iteration —> Vi indsætter de ting vi tror vi kan nå hos sprint backlog.
+- VI skal undervejes reflektere og evt lave ændringer 
+
+Rapport
+- Rapportskrivning sat ind som opgaver i sprint backlog
+- Rapport produkt kan splittes op i små dele undervejes.
+
