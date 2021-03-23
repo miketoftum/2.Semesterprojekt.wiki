@@ -218,7 +218,23 @@ Læg de avanceret brugsmønstre og usecase diagrammer i bilag og lav nogle simpl
 
 ### Fredag - Projektarbejde <br>
 Sted: Discord <br>
-Tidspunkt: 09:00 - <br>
+Tidspunkt: 09:00 - 12:00 <br>
 Dagsorden: Videre arbejde med inceptionsdokument <br>
-Fraværende: <br>
+Fraværende: Ingen <br>
+Referat: Der blev arbejdet videre med inceptionsdokumentet <br>
+
+## Uge 11
+### Fredag - Projektarbejde <br>
+Sted: Discord <br>
+Tidspunkt: 13:00 - 17:30 <br>
+Dagsorden: Færdiggørelse af inceptionsdokumentet <br>
+Fraværende: Ingen <br>
+Referat: Inceptionsdokumentet blev færdiggjort og afleveret <br>
+
+## Uge 12
+### Tirsdag - Projektarbejde <br>
+Sted: Discord <br>
+Tidspunkt: 09:00 - <br>
+Dagsorden: Opstart på analysefase <br>
+Fraværende: Ingen <br>
 Referat: <br>
