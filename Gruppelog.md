@@ -245,5 +245,5 @@ Inceptionsfase retrospekt, mangel på konkret vejledning samt, en følelse af ur
 Hvem er product owner?
 Hvordan ved vi hvilke elementer af de to forskellige metoder, der er vigtige for projektet? 
 Fx: Scrumbut, kan vi lave SCRUM og kun mødes 2 gange om ugen? Hvilke elementer af SCRUM er "canon"?
-
+User stories og brugsmønstre, virker lidt selvimodsigende og er forvirrende for os.
 Product backlog og sprint backlog, hvordan og hvornår?
