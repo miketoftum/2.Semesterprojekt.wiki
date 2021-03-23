@@ -251,6 +251,7 @@ Product backlog og sprint backlog, hvordan og hvornår?
 ### Tirsdag Vejledermøde
 Inceptionsfase retrospekt, mangel på konkret vejledning samt, en følelse af uretfærdighed i forhold til reviewdag. 
 - Læs stoffet og stil spørgsmål til konkrete ting, som vejleder kan svare på. 
+
 Hvem er product owner? 
 - Står for hvad der skal laves og hvorfor (ikke hvordan)
 - Tager de ting med til udviiklingsholdet og forklare ting i detaljer —> Godkender det til sidst.
@@ -269,8 +270,8 @@ Hvordan ved vi hvilke elementer af de to forskellige metoder, der er vigtige for
 Product backlog og sprint backlog, hvordan og hvornår?
 - Product backlog - en prioteret backlog, alt man skal nå under hele opgaven - Den er prioteret. 
 - Sprint backlog - Hvad man skal nå under hver sprint
-- Her udviklingsteamet vælge og lave sine opgaver- Det prioteres selv, medmindre man har behov for det. Hvad vi gerne vil nå for hver iteration —> Vi indsætter de ting vi tror vi kan nå hos sprint backlog.
-- VI skal undervejes reflektere og evt lave ændringer 
+- Her udviklingsteamet vælge og lave sine opgaver- Det prioteres selv, medmindre man har behov for andet. Hvad vi gerne vil nå for hver iteration —> Vi indsætter de ting vi tror vi kan nå hos sprint backlog.
+- Vi skal undervejes reflektere og evt lave ændringer 
 
 Rapport
 - Rapportskrivning sat ind som opgaver i sprint backlog
