@@ -234,7 +234,7 @@ Referat: Inceptionsdokumentet blev færdiggjort og afleveret <br>
 ## Uge 12
 ### Tirsdag - Projektarbejde <br>
 Sted: Discord <br>
-Tidspunkt: 09:00 - <br>
+Tidspunkt: 09:00 - 13:00 <br>
 Dagsorden: Opstart på analysefase <br>
 Fraværende: Ingen <br>
 Referat: Gruppen diskuterede elaborationsfasen, holdt en pause fra 10-12, for at læse om SCRUM.  
@@ -277,3 +277,9 @@ Rapport
 - Rapportskrivning sat ind som opgaver i sprint backlog
 - Rapport produkt kan splittes op i små dele undervejes.
 
+## Torsdag - Projektarbejde <br>
+Sted: Discord <br>
+Tidspunkt: 09:00 - <br>
+Dagsorden: Udvælge productowner, første scrummaster og oprette product backlog <br>
+Fraværende: Oskar(mødt 09:30) <br>
+Referat: <br>
