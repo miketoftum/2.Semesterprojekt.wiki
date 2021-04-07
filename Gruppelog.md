@@ -283,3 +283,5 @@ Tidspunkt: 09:00 - <br>
 Dagsorden: Udvælge productowner, første scrummaster og oprette product backlog <br>
 Fraværende: Oskar(mødt 09:30) <br>
 Referat: <br>
+
+## Uge 14
