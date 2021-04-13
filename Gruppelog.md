@@ -301,3 +301,4 @@ Spørgsmål til jeppe:
 Omkring Mikes fravær
 Producenter/producers/contributors, skal det være forskellige klasser? 
 User/editor? 
+Hvad skal system gøre?
