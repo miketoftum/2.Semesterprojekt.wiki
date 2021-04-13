@@ -289,15 +289,14 @@ Mike har været fraværende hele uge 14, uden at kommunikere hvorfor til gruppen
 Arbejdet i uge 14, var hindret af at ingen dukkede op til vejledermødet, og at hverken Emil/Mike dukkede op til de planlagte sprints. 
 
 ## Uge 15
-# Tirsdag d. 13
+### Tirsdag d. 13
 Planlagt møde på Discord klokken 09:00, Oskar spurgte om lov til udsættelse til 13.
-
 Discord møde klokken 13:00 
 Dagsorden: 
 Arbejd med sprint, der er blevet lavet programspecifikation, verb/noun, brugsmønstre.
 Arbejd videre med et klassediagram og CRC-kort.
 
-Spørgsmål til jeppe:
+### Spørgsmål til jeppe:
 Omkring Mikes fravær
 Producenter/producers/contributors, skal det være forskellige klasser? 
 User/editor? 
