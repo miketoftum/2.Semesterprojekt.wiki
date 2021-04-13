@@ -301,3 +301,14 @@ Omkring Mikes fravær
 Producenter/producers/contributors, skal det være forskellige klasser? 
 User/editor? 
 Hvad skal system gøre?
+
+
+###
+Dagsorden pr d. 13-04-2021
+
+Vi skal sætte alle opgaverne fra sprint backlog.io, ind i github, samt alle opgaverne fra product backlog. 
+
+Dette skal gøres inden fredag d. 16 
+Vi håber på at Mike svarer i løbet af ugen 
+
+Gruppen mødes igen fredag d. 16 klokken 13:00. 
