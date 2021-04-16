@@ -314,8 +314,8 @@ Vi håber på at Mike svarer i løbet af ugen
 Gruppen mødes igen fredag d. 16 klokken 13:00. 
 
 ### Vejledermøde 13-04-2021
-Ordstyrer: Oskar 
-Fraværende: Mike  
+Ordstyrer: Oskar <br>
+Fraværende: Mike  <br>
 
 Mikes fravær og hvornår kan vi se på Mike som ude af gruppen?
 
