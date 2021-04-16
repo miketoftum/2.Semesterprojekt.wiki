@@ -312,3 +312,31 @@ Dette skal gøres inden fredag d. 16
 Vi håber på at Mike svarer i løbet af ugen 
 
 Gruppen mødes igen fredag d. 16 klokken 13:00. 
+
+### Vejledermøde 13-04-2021
+Ordstyrer: Oskar 
+Fraværende: Mike  
+
+Mikes fravær og hvornår kan vi se på Mike som ude af gruppen?
+
+Jeppe har skrevet en mail til Mike og hvis han ikke svarer i løbet af ugen sender Jeppe en mail til uddannelsesadministrationen. Herefter skal vi betragte ham som ude af gruppen. Hvis han eventuelt dukker op senere i forløbet, må der tages stilling derefter. 
+
+Ansvarsområder 
+Oskar kommer med et forslag om at udlevere eller give udtryk for hvad der skal laves. Dette er så at hvis personer ikke dukker op til møderne har de et ansvars område som skal være løst. Der skal eventuelt udleveres områder som hver kan tage sig af i tilfældet af fravær i gruppen. 
+
+CRC kort og hvordan det skal laves. 
+Når vi skriver CRC-kort skal vi se det meget abstrakt. F.eks. UI-klassen bruger man normalt ikke da dette ikke er en aktør eller integrerer mellem de andre klasser. Husk at det er fordelt på det høje abstraktionsniveau altså så almindelige mennesker (Kunder) kan forstå hvad der menes.  
+Når vi kigger det igennem og laver en objektanalyse finder vi nok ud af at producers og contribes bare er en User-klasse. Metoder skal ikke på CRC-kort før implementeringsfasen, men sæt forskellige attributter på. 
+I et analyseklassediagram begynder man at sætte relationer mellem de forskellige abstrakte klasser. F.eks. skal User interagerer med Credits.  I et designklassediagram ved man at User skal kunne create Credit
+
+UML-diagram
+Production, producers og contribes er på abstraktions niveau så TV2 kan forstå programmet. Vi skal så i analysefasen kigge på domain-elementer f.eks. en politibil, ambulance og en brandbil de er alle sammen udrykningskøretøjer. Vi finder så ud af at vi skal bruge en klasse som hedder udrykningskøretøjer.
+I næste fase designfasen finder vi så ud af at udrykningskøretøj er bare er et køretøj og at hvert udrykningskøretøj udfyldes bare af en rolle. Derfra finder vi ud af hvordan vi vil implementere det på igennem en klasse der hedder Vehicle og en anden klasse der hedder Roles.
+
+Ide til skrivning på rapport og til eksamen, hvis Mike ikke længere er en del af gruppen.
+Dette er et “Get out of jail free card”. Brug Belbinsroller til eksamen og rapporten på grund af fraværet af Mike. F.eks. ”Vi mangler rollen leader i gruppen grundet Mikes fravær”. Skriv eventuelt omkring hvordan I så har løst problemet 
+
+Jeppes ide til sprintbacklog og productbacklog
+Lav det i GitHub 1000% gange nemmere end i draw.io
+
+
